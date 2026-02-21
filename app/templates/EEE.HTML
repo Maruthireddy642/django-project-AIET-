@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Electrical & Electronics Engineering Department</title>
+
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* ================= HEADER ================= */
+.header {
+    background: #4a1c12;
+    color: white;
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* LOGO */
+.header img {
+    height: 80px;
+    position: absolute;
+    left: 30px;
+}
+
+/* CENTER TEXT */
+.header-text {
+    margin: auto;
+    text-align: center;
+}
+
+/* ================= CONTENT SECTION ================= */
+.section {
+    padding: 40px 8%;
+    background: white;
+}
+
+/* LINKS */
+a {
+    color: #4a1c12;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* IMAGE GRID */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.image-card {
+    text-align: center;
+}
+
+/* IMAGE SIZE */
+.image-card img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.image-card p {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #4a1c12;
+    font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header img {
+        position: static;
+        display: block;
+        margin: 0 auto 15px;
+    }
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #4a1c12;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<div class="header">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7g7SilS1WAAr69v_EenhR2eydb8CEtXCAQ&s"
+         alt="AIET Logo">
+
+    <div class="header-text">
+        <h1>Department of Electrical & Electronics Engineering</h1>
+        <p>
+            Covers electrical machines, power systems, control systems,
+            and renewable energy technologies.
+        </p>
+    </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<div class="section">
+
+    <h2>Programs Offered</h2>
+    <ul>
+        <li>B.E Electrical & Electronics Engineering</li>
+    </ul>
+
+    <h2>Department Facilities</h2>
+
+    <div class="image-grid">
+
+        <div class="image-card">
+            <img src="images/eee_lab.jpg" alt="EEE Lab">
+            <p>Electrical Machines & Power Systems Lab</p>
+        </div>
+
+        <div class="image-card">
+            <img src="images/eee_faculty.jpg" alt="EEE Faculty">
+            <p>EEE Faculty Team</p>
+        </div>
+
+    </div>
+
+    <br><br>
+    <a href="/">← Back to Home</a>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+<div class="footer">
+    © 2026 Alva's Institute of Engineering & Technology
+</div>
+
+</body>
+</html>
